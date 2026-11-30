@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.6.21
+
+- The launcher takes keyboard focus as it opens so you can start typing immediately.
+- Top Apps follow pinned-tab behavior. Clicking an open favorite focuses its current page. Close its live tab with × or use Return to saved URL after navigating elsewhere.
+
 ## 1.6.20
 
 - The launcher opens over the active webpage with a translucent backdrop. On protected Chrome pages it opens in a separate tab. Escape dismisses it.
