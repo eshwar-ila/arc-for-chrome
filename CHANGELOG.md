@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.6.22
+
+- Launcher search includes Favorites and Pinned, including links inside pinned folders.
+- Search results show site icons when available.
+- Use Up and Down to select a result. With the cursor at the end of the search field, press Right to copy the selected web address into the field. Edit it and press Enter to open the new address.
+
 ## 1.6.21
 
 - The launcher takes keyboard focus as it opens so you can start typing immediately.
