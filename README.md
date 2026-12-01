@@ -52,7 +52,7 @@ The helper reads local Arc data only when you run it. It has no updater, analyti
 
 ## Optional compact layout on macOS
 
-**For extensions 1.6.19 through 1.6.21** download the [1.6.19 layout helper](https://eshwar-ila.github.io/arc-for-chrome/arc-for-chrome-macos-helper-1.6.19.zip), unzip it, open **Install Helper.command**, then choose **Recheck helper** in sidebar settings. Drag the handle on the right edge of the sidebar to resize it. For exact theme matching, approve access to your Chrome profile when prompted. The steps below apply to earlier versions.
+**For extensions 1.6.19 through 1.6.22** download the [1.6.19 layout helper](https://eshwar-ila.github.io/arc-for-chrome/arc-for-chrome-macos-helper-1.6.19.zip), unzip it, open **Install Helper.command**, then choose **Recheck helper** in sidebar settings. Drag the handle on the right edge of the sidebar to resize it. For exact theme matching, approve access to your Chrome profile when prompted. The steps below apply to earlier versions.
 
 
 The core sidebar works without the companion. The companion makes the compact window offset and Chrome theme matching more reliable.
@@ -74,6 +74,8 @@ Run `uninstall-macos-helper.sh` from the downloaded helper to remove it. Arc for
 | Switch to the previously used tab | `Control+Q` | `Alt+Q` |
 
 Chrome can leave suggested shortcuts unassigned. Open **Setup and privacy → Set keyboard shortcuts**, or go directly to `chrome://extensions/shortcuts`, and assign the shortcuts you want.
+
+Use **↑** and **↓** to select a launcher result. Press **Enter** to open it, or press **→** at the end of the search field to edit the selected web address before opening it.
 
 ## Privacy
 
